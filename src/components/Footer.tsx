@@ -43,8 +43,7 @@ export function Footer({ onOpenSheetsPanel }: FooterProps) {
 
         <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            Aviso ético: este mapeamento tem finalidade educativa e de autoconhecimento, não substituindo diagnóstico
-            médico ou acompanhamento psiquiátrico.
+            Aviso ético: este mapeamento por formulário tem a finalidade de identificar se o Método NeuroPrime é adequado ao seu momento atual — evitando que você invista em algo que não seja ideal para você — além de promover autoconhecimento. Não substitui a sessão de investigação que define o diagnóstico completo.
           </p>
           <p className="shrink-0">© {new Date().getFullYear()} Método NeuroPrime. Todos os direitos reservados.</p>
         </div>

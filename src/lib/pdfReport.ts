@@ -225,15 +225,15 @@ export function downloadDiagnosticPdf({
 
   // Ethical footer on last page
   doc.setDrawColor(226, 232, 240);
-  doc.line(marginX, pageHeight - 16, pageWidth - marginX, pageHeight - 16);
+  doc.line(marginX, pageHeight - 17, pageWidth - marginX, pageHeight - 17);
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7.5);
   doc.setTextColor(100, 116, 139);
-  doc.text(
-    'Aviso ético: este mapeamento tem finalidade educativa e de autoconhecimento, não substituindo diagnóstico médico ou psiquiátrico.',
-    marginX,
-    pageHeight - 10
+  const ethicalLines = doc.splitTextToSize(
+    'Aviso ético: este mapeamento por formulário tem a finalidade de identificar se o Método NeuroPrime é adequado ao seu momento atual — evitando que você invista em algo que não seja ideal para você — além de promover autoconhecimento. Não substitui a sessão de investigação que define o diagnóstico completo.',
+    contentWidth
   );
+  doc.text(ethicalLines, marginX, pageHeight - 12);
 
   const safeSlug = (protocolId || 'relatorio').replace(/[^a-zA-Z0-9_-]/g, '');
   doc.save(`diagnostico-metodo-neuroprime-${safeSlug}.pdf`);
