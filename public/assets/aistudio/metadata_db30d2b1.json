@@ -1,0 +1,6 @@
+{
+  "name": "Método NeuroPrime",
+  "description": "Método NeuroPrime — Identifique possíveis bloqueios emocionais e comportamentais nas áreas Profissional, Emocional e Relacionamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
